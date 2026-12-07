@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core surfaces */
+  --color-obsidian-950: #0c0d0f;
+  --color-obsidian-900: #141518;
+  --color-obsidian-800: #1e2024;
+  --color-obsidian-700: #2b2d33;
+
+  --color-ivory-50: #f4f0e8;
+  --color-ivory-100: #ede8df;
+  --color-ivory-200: #dfd8cc;
+  --color-ivory-300: #c9c2b8;
+
+  /* Ink / Typography */
+  --color-ink-950: #141414;
+  --color-ink-700: #3d3a36;
+  --color-ink-500: #6b655e;
+
+  /* Brand accents */
+  --color-accent-400: #f27a3a;
+  --color-accent-500: #e85d1a;
+  --color-accent-600: #d94e14;
+  --color-accent-glow: #ff8c42;
+
+  /* Semantic feedback */
+  --color-danger-500: #c93b2b;
+  --color-danger-100: #f9e3e0;
+
+  /* Typography */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-inter), ui-sans-serif, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    color-scheme: dark light;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-obsidian-950);
+    color: var(--color-ivory-100);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
